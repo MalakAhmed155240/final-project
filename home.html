@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الرئيسية - مطعم ليال</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        .header-banner {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                        url('pic/bnr.jpg') center/cover no-repeat;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .custom-brand-text {
+            color: #8d5a39 !important;
+            font-weight: bold;
+        }
+
+        .btn-custom {
+            background-color: #8d5a39;
+            border-color: #8d5a39;
+            color: #ffffff;
+        }
+
+        .btn-custom:hover {
+            background-color: #6f472d;
+            border-color: #6f472d;
+            color: #ffffff;
+        }
+
+        .feature-icon {
+            font-size: 50px;
+            color: #8d5a39;
+            margin-bottom: 15px;
+        }
+
+        
+
+    </style>
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand custom-brand-text fs-3" href="home.html">ليَـال</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" href="home.html">الرئيسية</a></li>
+                <li class="nav-item"><a class="nav-link" href="menu.html">القائمة</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">من نحن</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+                <li class="nav-item"><a class="nav-link" href="login.html">التسجيل</a></li>
+            </ul>
+
+            <a href="order.html" class="btn btn-custom">اطلب الآن <i class="fas fa-shopping-cart me-1"></i></a>
+        </div>
+    </div>
+</nav>
+
+
+<header class="header-banner text-white">
+    <div class="container">
+        <h1 class="display-2 fw-bold">مرحباً بكم في مطعم ليال</h1>
+        <p class="lead mt-3 mb-4">نكهات مميزة وتجربة طعام لا تُنسى</p>
+        <a href="menu.html" class="btn btn-custom btn-lg">اكتشف قائمتنا</a>
+    </div>
+</header>
+
+
+<section class="container text-center my-5">
+    <h2 class="custom-brand-text mb-4">لماذا نحن؟</h2>
+
+    <div class="row justify-content-center">
+        <div class="col-md-4 mb-4">
+            <i class="fas fa-utensils feature-icon"></i>
+            <h5 class="fw-bold">أطباق طازجة</h5>
+            <p class="text-muted small">نقدم وجبات يومية محضرة من أجود المكونات.</p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <i class="fas fa-star feature-icon"></i>
+            <h5 class="fw-bold">جودة عالية</h5>
+            <p class="text-muted small">معايير تقديم الطعام لدينا تضمن رضاكم.</p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <i class="fas fa-mug-hot feature-icon"></i>
+            <h5 class="fw-bold">مشروبات مميزة</h5>
+            <p class="text-muted small">اختيارات متنوعة من المشروبات الساخنة والباردة.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="container my-5">
+    <h2 class="custom-brand-text text-center mb-4">مختارات من قائمتنا</h2>
+
+    <div class="row">
+        <div class="col-md-4 mb-3">
+          <img src="pic/stak.jpg" class="rounded shadow-sm" 
+     style="width:350px; height:350px; object-fit:cover;">
+
+        </div>
+        <div class="col-md-4 mb-3">
+            <img src="pic/pasta.jpg" class="rounded shadow-sm" 
+     style="width:350px; height:350px; object-fit:cover;">
+
+        </div>
+        <div class="col-md-4 mb-3">
+            <img src="pic/mojito.jpg" class="rounded shadow-sm" 
+     style="width:350px; height:350px; object-fit:cover;">
+
+        </div>
+    </div>
+</section>
+
+
+<footer class="bg-dark text-white pt-5">
+    <div class="container">
+        <div class="row pb-4 text-center text-md-start justify-content-center">
+
+            <div class="col-md-4 mb-4 footer-section">
+                <h5 class="custom-brand-text mb-3 text-end">تواصل معنا</h5>
+                <ul class="list-unstyled text-end">
+                    <li><i class="fas fa-map-marker-alt ms-2"></i> طريق الملك، مبنى 1234</li>
+                    <li><i class="fas fa-phone ms-2"></i> +966 50 123 4567</li>
+                    <li><i class="fas fa-envelope ms-2"></i> info@restaurant.com</li>
+                </ul>
+            </div>
+
+            <div class="col-md-4 mb-4 text-center footer-section">
+                <h5 class="custom-brand-text mb-3">ساعات العمل</h5>
+                <ul class="list-unstyled">
+                    <li>يومياً: 1:00 م - 1:00 ص</li>
+                    <li>الجمعة: 2:00 م - 2:00 ص</li>
+                </ul>
+            </div>
+
+            <div class="col-md-4 mb-4 text-center footer-section">
+                <h5 class="custom-brand-text mb-3">تابعنا</h5>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="#" class="text-white fs-4"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="text-center py-3 bg-secondary text-white-50">
+        <p class="mb-0">جميع الحقوق محفوظة لمطعم ليال © 2025</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

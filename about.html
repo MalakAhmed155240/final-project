@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن - مطعم ليال</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        .header-banner {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('pic/bnr.jpg') center/cover no-repeat;
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .custom-brand-text {
+            color: #8d5a39 !important;
+        }
+
+        .btn-custom {
+            background-color: #8d5a39;
+            border-color: #8d5a39;
+            color: #ffffff;
+        }
+        .btn-custom:hover {
+            background-color: #6f472d;
+            border-color: #6f472d;
+            color: #ffffff;
+        }
+
+        .footer-section {
+            direction: rtl;
+        }
+
+        .footer-section ul {
+            margin: 0;
+            padding: 0;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 5px;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- الهيدر -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand custom-brand-text fw-bold fs-3">ليَـال</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item"><a class="nav-link" href="home.html">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">القائمة</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">من نحن</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">التسجيل</a></li>
+
+                </ul>
+
+                <a href="order.html" class="btn btn-custom d-block d-lg-inline-block">
+                    اطلب الآن <i class="fas fa-shopping-cart me-1"></i>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- البنر -->
+    <header class="header-banner text-white text-center">
+        <div class="container">
+            <h1 class="display-1 fw-bolder">من نحن</h1>
+            <p class="lead fw-light">تعرف على قصة مطعم ليال ورحلتنا في عالم النكهات</p>
+        </div>
+    </header>
+
+    <!-- المحتوى -->
+    <main class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+
+                <section class="mb-5">
+                    <h2 class="display-5 border-bottom pb-2 mb-4 custom-brand-text">رؤيتنا</h2>
+                    <p class="fs-5 text-muted">
+                        نسعى في <strong>مطعم ليال</strong> إلى تقديم تجربة طعام راقية تجمع بين الأصالة والحداثة،
+                        عبر تقديم أطباق مميزة مستوحاة من المطبخ العربي والعالمي، مع لمسة فريدة تجعل كل زيارة
+                        تجربة لا تُنسى.
+                    </p>
+                </section>
+
+                <section class="mb-5">
+                    <h2 class="display-5 border-bottom pb-2 mb-4 custom-brand-text">مهمتنا</h2>
+                    <p class="fs-5 text-muted">
+                        مهمتنا هي تقديم أطباق عالية الجودة باستخدام أجود المكونات الطازجة،
+                        مع خدمة راقية وأجواء مريحة تناسب العائلات والأفراد. نهدف لأن نكون أحد أفضل المطاعم
+                        التي تنال رضا عملائها باستمرار.
+                    </p>
+                </section>
+
+                <section class="mb-5">
+                    <h2 class="display-5 border-bottom pb-2 mb-4 custom-brand-text">قيمنا</h2>
+                    <ul class="fs-5 text-muted">
+                        <li>الجودة في كل طبق نقدمه.</li>
+                        <li>الاحترام والاهتمام بكل زائر.</li>
+                        <li>الالتزام بالوقت والمصداقية.</li>
+                        <li>الابتكار والحرص على تقديم أطباق جديدة باستمرار.</li>
+                    </ul>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="bg-dark text-white pt-5">
+        <div class="container">
+            <div class="row pb-4 text-center text-md-start justify-content-center">
+
+                <div class="col-md-4 mb-4 footer-section">
+                    <h5 class="custom-brand-text mb-3 text-end">تواصل معنا</h5>
+                    <ul class="list-unstyled text-end footer-list">
+                        <li><i class="fas fa-map-marker-alt ms-2"></i> طريق الملك، مبنى رقم 1234</li>
+                        <li><i class="fas fa-phone ms-2"></i> +966 50 123 4567</li>
+                        <li><i class="fas fa-envelope ms-2"></i> info@restaurant.com</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-4 footer-section text-center">
+                    <h5 class="custom-brand-text mb-3">ساعات العمل</h5>
+                    <ul class="list-unstyled text-center footer-list">
+                        <li>يومياً: 1:00 م - 1:00 ص</li>
+                        <li>الجمعة: 2:00 م - 2:00 ص</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-4 footer-section text-center">
+                    <h5 class="custom-brand-text mb-3">تابعنا</h5>
+                    <div class="social-icons d-flex justify-content-center align-items-center gap-3 mt-2">
+                        <a href="#" class="text-white fs-4"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="text-center py-3 bg-secondary text-white-50">
+            <p class="mb-0">جميع الحقوق محفوظة لمطعم ليًـال © 2025</p>
+        </div>
+    </footer>
+
+</body>
+</html>
